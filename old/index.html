@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <!-- ==========================================================================
+     #المشروع : موقع ريال جروب — أسمدة Bio-Si الحيوية
+     #الملف   : index.html — هيكل الصفحة
+     #النسخة  : 3
+     #اللغات  : عربي (افتراضي) + إنجليزي، عبر سمات data-ar / data-en
+     #ملاحظة  : المنتجات والصور والفيديو ودليل التسميد كلها تُرسم من
+                script.js — لا يُكتب أي منها هنا يدويًا.
+
+     #فهرس_الصفحة
+     ------------------------------------------------------------
+     #الهيدر · #الهيرو · #عن_الشركة · #النتائج · #المنتجات
+     #دليل_التسميد · #المعرض · #التواصل · #الفوتر · #النوافذ
+     ========================================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ريال جروب | Bio-Si — أسمدة حيوية قائمة على السيليكون النشط</title>
+  <meta name="description"
+    content="ريال جروب: أسمدة معدنية وحيوية نشطة بيولوجيًا من موسكو منذ 2018. 12 منتجًا بقيادة Bio-Si، السماد الوحيد عالميًا القائم على سيليكون حر نقي. زيادة إنتاجية موثقة 15–40٪.">
+  <meta name="theme-color" content="#041f14">
+  <meta property="og:title" content="ريال جروب | Bio-Si — أسمدة حيوية">
+  <meta property="og:description" content="أسمدة معدنية وحيوية نشطة بيولوجيًا. زيادة إنتاجية موثقة من 15٪ إلى 40٪.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230d8f5e'/%3E%3Cpath d='M15 49c0-16 12-30 34-32-2 21-15 33-31 33-1 0-2 0-3-1z' fill='%23fff'/%3E%3Cpath d='M36 17c3 3.4 5 6.2 5 8.6a5 5 0 0 1-10 0c0-2.4 2-5.2 5-8.6z' fill='%2317739b'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- #شريط_تقدّم_القراءة -->
+  <div class="scroll-progress"></div>
+
+
+  <!-- ==========================================================================
+     #الهيدر
+     ========================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+
+      <a href="#home" class="brand" aria-label="Real Group — Bio-Si">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="lgLeaf" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#23cc88" />
+              <stop offset="55%" stop-color="#0d8f5e" />
+              <stop offset="100%" stop-color="#075436" />
+            </linearGradient>
+            <linearGradient id="lgDrop" x1="30" y1="16" x2="42" y2="34" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#4bb0d6" />
+              <stop offset="100%" stop-color="#17739b" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="18" fill="url(#lgLeaf)" />
+          <!-- #ورقة : شكل ورقة أنيق -->
+          <path d="M15 49c0-16 12-30 34-32-2 21-15 33-31 33-1 0-2 0-3-1z" fill="#fff" fill-opacity=".95" />
+          <!-- #عرق_الورقة -->
+          <path d="M17 47C24 36 33 28 45 20" stroke="#0a704a" stroke-width="2.2" stroke-linecap="round" />
+          <!-- #قطرة : ترمز للسيليكون السائل النشط -->
+          <path d="M36 17c3 3.4 5 6.2 5 8.6a5 5 0 0 1-10 0c0-2.4 2-5.2 5-8.6z" fill="url(#lgDrop)" />
+          <circle cx="34.2" cy="24.5" r="1.3" fill="#fff" fill-opacity=".85" />
+        </svg>
+        <span class="brand-text">
+          <b>Real Group</b>
+          <span data-ar="BIO-SI · أسمدة حيوية" data-en="BIO-SI · Bio-Fertilizers">BIO-SI · أسمدة حيوية</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="main">
+        <ul>
+          <li><a href="#about" data-ar="عن الشركة" data-en="About">عن الشركة</a></li>
+          <li><a href="#results" data-ar="النتائج" data-en="Results">النتائج</a></li>
+          <li><a href="#products" data-ar="المنتجات" data-en="Products">المنتجات</a></li>
+          <li><a href="#guide" data-ar="دليل التسميد" data-en="Program">دليل التسميد</a></li>
+          <li><a href="#media" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+          <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+
+        <!-- ============================================================
+           #مبدّل_اللغة_بالعلمين
+           #لتغيير_العلم : استبدل محتوى <svg class="flag"> بعلم بلدك.
+           ============================================================ -->
+        <div class="lang-switch" role="group" aria-label="language">
+          <button class="lang-btn active" data-lang="ar" aria-pressed="true" title="العربية">
+            <svg class="flag" viewBox="0 0 60 30" aria-hidden="true">
+              <rect width="60" height="10" y="0" fill="#00843d" />
+              <rect width="60" height="10" y="10" fill="#ffffff" />
+              <rect width="60" height="10" y="20" fill="#000000" />
+              <rect width="15" height="30" x="0" fill="#ce1126" />
+            </svg>
+            <span>ع</span>
+          </button>
+
+          <button class="lang-btn" data-lang="en" aria-pressed="false" title="English">
+            <svg class="flag" viewBox="0 0 60 30" aria-hidden="true">
+              <clipPath id="ukClip">
+                <path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" />
+              </clipPath>
+              <rect width="60" height="30" fill="#012169" />
+              <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6" />
+              <path d="M0,0 L60,30 M60,0 L0,30" stroke="#c8102e" stroke-width="4" clip-path="url(#ukClip)" />
+              <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10" />
+              <path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6" />
+            </svg>
+            <span>EN</span>
+          </button>
+        </div>
+
+        <a class="whatsapp-pill" href="https://wa.me/79267283888" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8.9-.1.2-.3.2-.6.1-.2-.1-1-.4-2-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s1 2.6 1.1 2.8c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z" />
+          </svg>
+          <span data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="menu"><i></i></button>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ==========================================================================
+     #الهيرو — قسم داكن
+     ========================================================================== -->
+    <section id="home" class="hero">
+      <!-- #هالتان_تطفوان ببطء خلف المحتوى -->
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-glow two" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+
+        <div class="hero-copy">
+          <span class="eyebrow anim-rise" style="animation-delay:.05s" data-ar="تقنية زراعية روسية · منذ 2018"
+            data-en="Russian agri-tech · since 2018">تقنية زراعية روسية · منذ 2018</span>
+
+          <h1 class="anim-rise" style="animation-delay:.15s"
+            data-ar-html="من التربة إلى الحصاد،<br>بقوة <span class='grad-text'>السيليكون الحيوي</span>"
+            data-en-html="From soil to harvest,<br>powered by <span class='grad-text'>bio-active silicon</span>">
+            من التربة إلى الحصاد،<br>بقوة <span class="grad-text">السيليكون الحيوي</span>
+          </h1>
+
+          <p class="lead anim-rise" style="animation-delay:.25s"
+            data-ar="ريال جروب تُنتج أسمدة معدنية وحيوية نشطة بيولوجيًا — تقودها عائلة Bio-Si، السماد العضوي الوحيد عالميًا القائم على سيليكون حر نقي — لزراعة أعلى إنتاجية ومقاومة أقوى."
+            data-en="Real Group produces bio-active mineral fertilizers — led by the Bio-Si family, the world's only organic fertilizer built on pure free silicon — for higher yields and stronger resistance.">
+            ريال جروب تُنتج أسمدة معدنية وحيوية نشطة بيولوجيًا.
+          </p>
+
+          <div class="hero-cta anim-rise" style="animation-delay:.35s">
+            <a href="#guide" class="btn btn-primary">
+              <span data-ar="ابدأ ببرنامج محصولك" data-en="Start with your crop">ابدأ ببرنامج محصولك</span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="https://wa.me/79267283888" target="_blank" rel="noopener" class="btn btn-ghost"
+              data-ar="تواصل عبر واتساب" data-en="Chat on WhatsApp">تواصل عبر واتساب</a>
+          </div>
+
+          <div class="stat-rail anim-rise" style="animation-delay:.45s">
+            <div class="stat">
+              <b>15–40%</b>
+              <span data-ar="زيادة موثقة في الإنتاجية" data-en="documented yield increase">زيادة موثقة في
+                الإنتاجية</span>
+            </div>
+            <div class="stat">
+              <b>12</b>
+              <span data-ar="منتجًا في الكتالوج" data-en="products in the catalog">منتجًا في الكتالوج</span>
+            </div>
+            <div class="stat">
+              <b>9+</b>
+              <span data-ar="دول تصدير وتمثيل" data-en="export &amp; rep. countries">دول تصدير وتمثيل</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual anim-rise" style="animation-delay:.3s">
+          <div class="hero-frame">
+            <img src="assets/img/rice-paddy-sunset.jpg" alt="" fetchpriority="high">
+            <span class="frame-tag" data-ar="حقول تجارب حقيقية" data-en="Real trial fields">حقول تجارب حقيقية</span>
+          </div>
+          <div class="hero-product">
+            <img src="assets/img/bottle-green.jpg" alt="Bio-Si">
+            <b data-ar="المنتج الرائد" data-en="Flagship">المنتج الرائد</b>
+            <span data-ar="ريال بيوسي" data-en="Real BioSi">ريال بيوسي</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+     #عن_الشركة
+     ========================================================================== -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+
+        <div class="about-image" data-reveal>
+          <img src="assets/img/sprout.jpg" alt="" loading="lazy">
+          <!-- #سنة_التأسيس : 2018 -->
+          <div class="badge-since">
+            <b>2018</b>
+            <span data-ar="سنة التأسيس" data-en="founded">سنة التأسيس</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <span class="eyebrow" data-ar="عن ريال جروب" data-en="About Real Group">عن ريال جروب</span>
+          <h2 data-ar="من موسكو إلى حقولكم" data-en="From Moscow to your fields">من موسكو إلى حقولكم</h2>
+
+          <p data-ar="تأسست ريال جروب عام 2018 في موسكو، ولها اليوم مكاتب تمثيلية في كازاخستان وأذربيجان. نؤمن بأن مستقبل الزراعة يقوم على تكامل العلم مع الطبيعة، ولذا طوّرنا جيلًا جديدًا من الأسمدة القائمة على المعادن النشطة بيولوجيًا."
+            data-en="Real Group was founded in Moscow in 2018 and today runs representative offices in Kazakhstan and Azerbaijan. We believe agriculture's future lies in joining science with nature — so we built a new generation of fertilizers on bio-active minerals.">
+            تأسست ريال جروب عام 2018 في موسكو.
+          </p>
+
+          <p data-ar="لا يقتصر نهجنا على منتج واحد، بل يمتد ليشمل تشكيلة متكاملة من الأسمدة المعدنية والحيوية، تجمعها قاعدة علمية واحدة: استخدام العناصر الطبيعية في صورة فائقة النشاط لضمان امتصاصها المباشر على المستوى الخلوي."
+            data-en="Our approach spans a full range of mineral and bio-fertilizers, united by one scientific foundation: natural elements in hyper-active form, for direct absorption at the cellular level.">
+            لا يقتصر نهجنا على منتج واحد.
+          </p>
+
+          <div class="feature-grid">
+            <div class="feature-card" data-reveal style="--d:0ms">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M12 2v4M12 18v4M4.9 4.9l2.9 2.9M16.2 16.2l2.9 2.9M2 12h4M18 12h4M4.9 19.1l2.9-2.9M16.2 7.8l2.9-2.9" />
+              </svg>
+              <h4 data-ar="تقنية النشاط الحيوي" data-en="Bio-activation">تقنية النشاط الحيوي</h4>
+              <p data-ar="معالجة فيزيائية دقيقة تجعل المعادن الطبيعية قابلة للذوبان والامتصاص الفوري."
+                data-en="Precision processing makes natural minerals instantly soluble and absorbable.">معالجة دقيقة
+                للمعادن الطبيعية.</p>
+            </div>
+
+            <div class="feature-card" data-reveal style="--d:80ms">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 3l8 3.6v5.2c0 4.9-3.4 8.3-8 9.2-4.6-.9-8-4.3-8-9.2V6.6L12 3z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+              <h4 data-ar="تأثير مزدوج" data-en="Dual effect">تأثير مزدوج</h4>
+              <p data-ar="تغذية ودرع حيوي معًا: حاجز طبيعي ضد الآفات وتخفيف للإجهاد المناخي."
+                data-en="Nutrition and bio-shield in one: a natural pest barrier plus climate-stress relief.">تغذية ودرع
+                حيوي معًا.</p>
+            </div>
+
+            <div class="feature-card" data-reveal style="--d:160ms">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M3 13h4l2.5 6L14 5l2.5 8H21" />
+              </svg>
+              <h4 data-ar="تكامل آمن" data-en="Safe compatibility">تكامل آمن</h4>
+              <p data-ar="قابلة للخلط مع المبيدات الفطرية والحشرية، ما يقلل الجرعات الكيميائية المطلوبة."
+                data-en="Tank-mixes safely with fungicides and insecticides, cutting the chemical dose needed.">قابلة
+                للخلط مع المبيدات.</p>
+            </div>
+
+            <div class="feature-card" data-reveal style="--d:240ms">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+                <path d="M4 20h16M7 20V11M12 20V5M17 20v-6" />
+              </svg>
+              <h4 data-ar="نتائج مثبتة" data-en="Proven results">نتائج مثبتة</h4>
+              <p data-ar="زيادة إنتاجية موثقة من 15٪ إلى 30٪ لدى شركائنا في روسيا وتركيا وكازاخستان وأذربيجان."
+                data-en="A documented 15–30% yield increase with partners across Russia, Türkiye, Kazakhstan and Azerbaijan.">
+                زيادة إنتاجية موثقة لدى شركائنا.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+     #النتائج — قسم داكن
+     ========================================================================== -->
+    <section id="results" class="section dark">
+      <!-- #فاصل_منحنٍ علوي -->
+      <div class="curve-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+          <path d="M0,44 C360,0 1080,0 1440,44 L1440,0 L0,0 Z" fill="#f7f9f5" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow" data-ar="نتائج ميدانية موثقة" data-en="Documented field results">نتائج ميدانية
+            موثقة</span>
+          <h2 data-ar="أرقام تتحدث عن نفسها" data-en="Numbers that speak for themselves">أرقام تتحدث عن نفسها</h2>
+          <p data-ar="بيانات مجمّعة من تجارب حقلية بين عامَي 2010 و2026، على تربة ومناخات مختلفة."
+            data-en="Data gathered from field trials between 2010 and 2026, across varied soils and climates.">
+            بيانات مجمّعة من تجارب حقلية.
+          </p>
+        </div>
+
+        <!-- #يُرسم_من : renderResults() -->
+        <div class="results-grid" id="resultsGrid"></div>
+
+        <p class="source-line" data-reveal
+          data-ar="المصدر: تجارب حقلية في روسيا، بيلاروسيا، كازاخستان، الصين، وتركيا · 2010–2026"
+          data-en="Source: field trials in Russia, Belarus, Kazakhstan, China and Türkiye · 2010–2026">
+          المصدر: تجارب حقلية · 2010–2026
+        </p>
+      </div>
+
+      <!-- #فاصل_منحنٍ سفلي -->
+      <div class="curve-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+          <path d="M0,0 C360,44 1080,44 1440,0 L1440,44 L0,44 Z" fill="#f7f9f5" />
+        </svg>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+     #المنتجات
+     ========================================================================== -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow" data-ar="الكتالوج" data-en="The catalog">الكتالوج</span>
+          <h2 data-ar="12 حلًا غذائيًا لكل مرحلة نمو" data-en="12 nutrition solutions, every growth stage">12 حلًا
+            غذائيًا لكل مرحلة نمو</h2>
+          <p data-ar="من السيليكون الحيوي الحر إلى الأسمدة البوليمرية بطيئة الإطلاق — كل منتج مصمَّم لحاجة محددة في التربة أو المحصول."
+            data-en="From free bio-active silicon to slow-release polymer fertilizers — each product is engineered for a specific soil or crop need.">
+            كل منتج مصمَّم لحاجة محددة.
+          </p>
+        </div>
+
+        <!-- #يُرسم_من : renderProducts() -->
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+     #دليل_التسميد — الأداة التفاعلية
+     #بديل : حلّ محل قسم التقييمات. يمنح المزارع برنامجًا عمليًا قابلًا للتطبيق.
+     ========================================================================== -->
+    <section id="guide" class="section tinted">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow" data-ar="أداة عملية" data-en="Practical tool">أداة عملية</span>
+          <h2 data-ar="اختر محصولك، واحصل على برنامجك" data-en="Pick your crop, get your program">اختر محصولك، واحصل على
+            برنامجك</h2>
+          <p data-ar="برنامج تسميد كامل مرحلة بمرحلة، بالمنتج والجرعة لكل مرحلة نمو. اضغط أي منتج لقراءة تفاصيله."
+            data-en="A complete stage-by-stage feeding program, with the product and rate for each growth stage. Tap any product to read its details.">
+            برنامج تسميد كامل مرحلة بمرحلة.
+          </p>
+        </div>
+
+        <div class="guide-shell" data-reveal>
+          <!-- #يُرسم_من : renderCropList() -->
+          <div class="crop-list" id="cropList" role="tablist"></div>
+          <!-- #يُرسم_من : renderCropPanel() -->
+          <div class="guide-panel" id="guidePanel"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+     #المعرض — صور + فيديوهات
+     #ملاحظة : صور من أرشيف الشركة فقط. لا رفع من الزوار.
+     ========================================================================== -->
+    <section id="media" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow" data-ar="من أرشيفنا" data-en="From our archive">من أرشيفنا</span>
+          <h2 data-ar="صور وفيديوهات من حقولنا" data-en="Photos and videos from our fields">صور وفيديوهات من حقولنا</h2>
+          <p data-ar="لقطات من تجاربنا الميدانية عبر عدة مواسم ودول. اضغط أي هاشتاق لعرض صوره فقط."
+            data-en="Shots from our field trials across seasons and countries. Tap any hashtag to see only its photos.">
+            لقطات من تجاربنا الميدانية.
+          </p>
+        </div>
+
+        <!-- #تبويبات : صور | فيديوهات -->
+        <div class="media-tabs" role="tablist">
+          <span class="tab-slider" id="tabSlider" aria-hidden="true"></span>
+
+          <button class="media-tab active" data-tab="photos" role="tab">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <circle cx="8.5" cy="10" r="1.5" />
+              <path d="m21 16-5-5-4 4-2-2-7 7" />
+            </svg>
+            <span data-ar="الصور" data-en="Photos">الصور</span>
+          </button>
+
+          <button class="media-tab" data-tab="videos" role="tab">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="2" y="5" width="14" height="14" rx="2" />
+              <path d="m16 11 6-4v10l-6-4z" />
+            </svg>
+            <span data-ar="الفيديوهات" data-en="Videos">الفيديوهات</span>
+          </button>
+        </div>
+
+        <!-- #لوحة_الصور -->
+        <div class="media-pane on" data-pane="photos">
+          <!-- #يُرسم_من : renderTagFilter() -->
+          <div class="tag-filter" id="tagFilter" role="group" aria-label="filter by hashtag"></div>
+          <!-- #يُرسم_من : renderGallery() -->
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+
+        <!-- #لوحة_الفيديوهات -->
+        <div class="media-pane" data-pane="videos">
+          <!-- #يُرسم_من : renderVideos() -->
+          <div class="video-grid" id="videoGrid"></div>
+
+          
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+     #التواصل
+     ========================================================================== -->
+    <section id="contact" class="section tinted">
+      <div class="container contact-grid">
+
+        <div class="contact-info" data-reveal>
+          <span class="eyebrow" data-ar="تواصل معنا" data-en="Get in touch">تواصل معنا</span>
+          <h2 data-ar="لنبدأ موسم حصاد استثنائي" data-en="Let's start an exceptional harvest">لنبدأ موسم حصاد استثنائي
+          </h2>
+          <p data-ar="فريقنا جاهز للإجابة عن استفساراتكم حول المنتجات والتوريد، بكميات من 50 كغم حتى 1000 طن."
+            data-en="Our team is ready to answer questions on products and supply, from 50 kg up to 1,000 tonnes.">
+            فريقنا جاهز للإجابة عن استفساراتكم.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <a href="tel:+79267283888">
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round">
+                    <path
+                      d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
+                  </svg></span>
+                <span class="num">+7 926 728 3888</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+79175126191">
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round">
+                    <path
+                      d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
+                  </svg></span>
+                <span class="num">+7 917 512 6191</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:realcambny@gmail.com">
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m2 7 10 6 10-6" />
+                  </svg></span>
+                <span class="num">realcambny@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <div>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg></span>
+                <span data-ar="روسيا، موسكو" data-en="Moscow, Russia">روسيا، موسكو</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- #نموذج_التواصل — 6 حقول بسيطة -->
+        <form class="contact-form" id="contactForm" data-reveal novalidate>
+
+          <!-- #الاسم_والكنية -->
+          <div class="row2">
+            <div class="field">
+              <label data-ar="الاسم" data-en="First name">الاسم<span class="req">*</span></label>
+              <input type="text" id="cFirst" required autocomplete="given-name" data-ar-ph="اسمك"
+                data-en-ph="Your first name" placeholder="اسمك">
+            </div>
+            <div class="field">
+              <label data-ar="الكنية" data-en="Last name">الكنية<span class="req">*</span></label>
+              <input type="text" id="cLast" required autocomplete="family-name" data-ar-ph="كنيتك"
+                data-en-ph="Your last name" placeholder="كنيتك">
+            </div>
+          </div>
+
+          <!-- #الدولة : من أي دولة يراسلنا -->
+          <div class="field">
+            <label data-ar="الدولة التي تراسلنا منها" data-en="Country you're writing from">الدولة<span
+                class="req">*</span></label>
+            <div class="select-wrap">
+              <select id="cCountry" required autocomplete="country"></select>
+            </div>
+          </div>
+
+          <!-- #رقم_الهاتف -->
+          <div class="field">
+            <label data-ar="رقم الهاتف" data-en="Phone number">رقم الهاتف<span class="req">*</span></label>
+            <input type="tel" id="cPhone" required autocomplete="tel" dir="ltr" data-ar-ph="+7 900 000 0000"
+              data-en-ph="+7 900 000 0000" placeholder="+7 900 000 0000">
+          </div>
+
+          <!-- #البريد_الإلكتروني -->
+          <div class="field">
+            <label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني<span class="req">*</span></label>
+            <input type="email" id="cEmail" required autocomplete="email" data-ar-ph="you@example.com"
+              data-en-ph="you@example.com" placeholder="you@example.com">
+          </div>
+
+          <!-- #الرسالة : حد أقصى 4000 حرف -->
+          <div class="field">
+            <label data-ar="رسالتك" data-en="Your message">رسالتك<span class="req">*</span></label>
+            <textarea id="cMsg" rows="5" required data-ar-ph="أخبرنا عن محصولك، مساحة الأرض، والكمية المطلوبة..."
+              data-en-ph="Tell us about your crop, field size, and the quantity you need..."
+              placeholder="أخبرنا عن محصولك، مساحة الأرض، والكمية المطلوبة..."></textarea>
+            <div class="char-meter" id="charMeter">
+              <span class="bar"><i></i></span>
+              <span class="num">0 / 4000</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" type="submit" data-ar="إرسال الرسالة" data-en="Send message">إرسال
+            الرسالة</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==========================================================================
+     #الفوتر
+     ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div>
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="lgLeafF" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#23cc88" />
+                <stop offset="55%" stop-color="#0d8f5e" />
+                <stop offset="100%" stop-color="#075436" />
+              </linearGradient>
+              <linearGradient id="lgDropF" x1="30" y1="16" x2="42" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4bb0d6" />
+                <stop offset="100%" stop-color="#17739b" />
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="18" fill="url(#lgLeafF)" />
+            <path d="M15 49c0-16 12-30 34-32-2 21-15 33-31 33-1 0-2 0-3-1z" fill="#fff" fill-opacity=".95" />
+            <path d="M17 47C24 36 33 28 45 20" stroke="#0a704a" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M36 17c3 3.4 5 6.2 5 8.6a5 5 0 0 1-10 0c0-2.4 2-5.2 5-8.6z" fill="url(#lgDropF)" />
+          </svg>
+          <span class="brand-text">
+            <b>Real Group</b>
+            <span data-ar="BIO-SI · أسمدة حيوية" data-en="BIO-SI · Bio-Fertilizers">BIO-SI · أسمدة حيوية</span>
+          </span>
+        </div>
+        <p class="blurb" data-ar="أسمدة معدنية وحيوية نشطة بيولوجيًا، من موسكو إلى حقول العالم منذ 2018."
+          data-en="Bio-active mineral fertilizers, from Moscow to fields around the world since 2018.">
+          أسمدة معدنية وحيوية نشطة بيولوجيًا.
+        </p>
+      </div>
+
+      <div>
+        <h5 data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</h5>
+        <ul>
+          <li><a href="#about" data-ar="عن الشركة" data-en="About">عن الشركة</a></li>
+          <li><a href="#results" data-ar="النتائج" data-en="Results">النتائج</a></li>
+          <li><a href="#products" data-ar="المنتجات" data-en="Products">المنتجات</a></li>
+          <li><a href="#guide" data-ar="دليل التسميد" data-en="Program">دليل التسميد</a></li>
+          <li><a href="#media" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 data-ar="منتجات مميزة" data-en="Featured products">منتجات مميزة</h5>
+        <ul>
+          <li><a href="#products" data-ar="ريال بيوسي" data-en="Real BioSi">ريال بيوسي</a></li>
+          <li><a href="#products" data-ar="أكوادون مايكرو وكورا" data-en="Aquadon Micro &amp; Cora">أكوادون مايكرو
+              وكورا</a></li>
+          <li><a href="#products" data-ar="NPK 18-18-18" data-en="NPK 18-18-18">NPK 18-18-18</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 data-ar="تواصل معنا" data-en="Contact">تواصل معنا</h5>
+        <ul>
+          <li><a href="tel:+79267283888" class="num">+7 926 728 3888</a></li>
+          <li><a href="mailto:realcambny@gmail.com">realcambny@gmail.com</a></li>
+          <li><a href="https://wa.me/79267283888" target="_blank" rel="noopener" data-ar="راسلنا على واتساب"
+              data-en="Message us on WhatsApp">راسلنا على واتساب</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span data-ar="© 2026 ريال جروب. جميع الحقوق محفوظة." data-en="© 2026 Real Group. All rights reserved.">© 2026
+        ريال جروب. جميع الحقوق محفوظة.</span>
+      <span data-ar="صُنع بعناية لخدمة الزراعة المستدامة" data-en="Crafted with care for sustainable agriculture">صُنع
+        بعناية لخدمة الزراعة المستدامة</span>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================================================
+     #النوافذ
+     ========================================================================== -->
+
+  <!-- #نافذة_تفاصيل_المنتج — تُملأ من openProductModal() -->
+  <div class="overlay" id="productModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <img src="" alt="">
+        <button class="modal-close" data-close aria-label="close">✕</button>
+      </div>
+      <div class="modal-body">
+        <span class="tagline"></span>
+        <h3 class="modal-title"></h3>
+        <div class="nutrient-tags"></div>
+        <ul class="modal-list"></ul>
+        <div class="modal-cta">
+          <a href="https://wa.me/79267283888" target="_blank" rel="noopener" class="btn btn-primary btn-sm"
+            data-ar="اطلب عبر واتساب" data-en="Order via WhatsApp">اطلب عبر واتساب</a>
+          <a href="mailto:realcambny@gmail.com" class="btn btn-outline btn-sm" data-ar="راسلنا بالبريد"
+            data-en="Email us">راسلنا بالبريد</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- #الصورة_المكبّرة -->
+  <div class="overlay" id="lightbox" role="dialog" aria-modal="true">
+    <figure class="lightbox-figure">
+      <img src="" alt="">
+      <figcaption>
+        <b></b>
+        <span class="tags"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- #مشغّل_الفيديو -->
+  <div class="overlay" id="videoModal" role="dialog" aria-modal="true">
+    <div class="video-box">
+      <div class="ratio"></div>
+      <p class="vcap"></p>
+    </div>
+  </div>
+
+  <!-- #تنبيه_منبثق -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <!-- #قائمة_الدول أولًا، ثم منطق الموقع -->
+  <script src="countries.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

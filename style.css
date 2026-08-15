@@ -831,23 +831,32 @@ html[dir="rtl"] .product-card .more-btn:hover svg{ transform:scaleX(-1) translat
 .guide-gain span{ font-size:10.5px; color:rgba(255,255,255,.85); }
 
 /* #الجدول_الزمني : خط رأسي بأرقام مراحل مرقّمة */
-.stage-list{ position:relative; padding-inline-start:44px; }
+/* #الجدول_الزمني : خط رأسي بأرقام مرقّمة
+   #الحساب : الحاوية لها حشوة 46px من جهة البداية. الخط في منتصف تلك
+   المساحة عند 23px، والأرقام (34px) تتمركز عليه. هذا يعمل في الاتجاهين
+   لأننا نستخدم inset-inline-start فقط. */
+.stage-list{ position:relative; padding-inline-start:46px; }
 .stage-list::before{
-  content:""; position:absolute; inset-inline-start:15px; top:12px; bottom:12px;
-  width:2.5px; border-radius:3px;
+  content:""; position:absolute; inset-inline-start:23px; top:14px; bottom:14px;
+  width:2.5px; border-radius:3px; transform:translateX(-50%);
   background:linear-gradient(180deg, var(--si-400), var(--em-500) 55%, var(--am-400));
 }
+html[dir="rtl"] .stage-list::before{ transform:translateX(50%); }
+
 .stage{ position:relative; padding-bottom:28px; }
 .stage:last-child{ padding-bottom:0; }
-/* #رقم_المرحلة : دائرة مرقّمة بدل نقطة بسيطة */
+/* #رقم_المرحلة : دائرة مرقّمة تجلس فوق الخط تمامًا
+   مركز الرقم عند 23px من حافة الحاوية = -23px من حافة محتوى المرحلة،
+   والرقم عرضه 34px فيبدأ عند -23-17 = -40px. */
 .stage .step-num{
-  position:absolute; inset-inline-start:-44px; top:0;
-  width:32px; height:32px; border-radius:50%;
+  position:absolute; inset-inline-start:-40px; top:-2px;
+  width:34px; height:34px; border-radius:50%;
   display:flex; align-items:center; justify-content:center;
   background:var(--day-0);
   border:2.5px solid var(--em-500);
   font-family:var(--font-mono); font-size:13px; font-weight:700; color:var(--em-700);
-  direction:ltr; z-index:1;
+  z-index:2;
+  box-shadow:0 0 0 4px var(--day-0);
 }
 .stage:hover .step-num{ background:var(--em-500); color:#fff; border-color:var(--em-500); }
 .stage h4{ margin:0 0 4px; font-family:var(--font-display); font-weight:500; font-size:16px; color:var(--em-950); }
@@ -893,9 +902,11 @@ html[dir="rtl"] .product-card .more-btn:hover svg{ transform:scaleX(-1) translat
 }
 .media-tab.active{ color:#fff; }
 .media-tab svg{ width:15px; height:15px; }
-/* #المؤشّر_المنزلق : يتحرك خلف التبويب النشط */
+/* #المؤشّر_المنزلق : يتحرك خلف التبويب النشط
+   #إصلاح_RTL : نثبّت المؤشّر على left:0 كنقطة أصل ثابتة، فيعمل الإزاحة
+   (translateX) المحسوبة من JS بإحداثيات فيزيائية موحّدة في الاتجاهين. */
 .tab-slider{
-  position:absolute; z-index:1; top:4px; bottom:4px;
+  position:absolute; z-index:1; top:4px; bottom:4px; left:0;
   border-radius:var(--r-full); background:var(--em-950);
   transition:transform .38s var(--ease), width .38s var(--ease);
 }

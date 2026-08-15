@@ -30,6 +30,11 @@
    #لإضافة_منتج : انسخ أي كائن أدناه وعدّل حقوله.
    ========================================================================== */
 const PRODUCTS = [
+  /* ملاحظة: صور المنتجات في مجلد assets/photo-product/ بأسماء 1..9
+     (بامتدادات مختلطة jpg/jpeg حسب ملفاتك). لتبديل صورة: استبدل الملف
+     بنفس الاسم، أو غيّر مسار img أدناه. */
+
+  /* ===== 1 · ريال بيوسي (يبقى كما هو) ===== */
   {
     img:"assets/photo-product/1.jpg",
     ar:{ name:"ريال بيوسي", tagline:"سيليكون نشط بيولوجيًا حر 100٪",
@@ -57,247 +62,206 @@ const PRODUCTS = [
         "Applied three ways: pre-sowing seed treatment, foliar spray, or soil irrigation."
       ]}
   },
+
+  /* ===== 2 · كورا N (سلسلة كورا — عناصر كبرى) ===== */
   {
     img:"assets/photo-product/2.jpeg",
-    ar:{ name:"منغنيز – فوسفور", tagline:"مخصب ورقي مضاد للإجهاد",
-      desc:"يمد النبات بالمنغنيز والفوسفور سريعَي الامتصاص، يعزز المناعة والبناء الضوئي، وفعّال خصوصًا في التربة الحمضية.",
-      tags:["Mn 13.9٪","P 6.6٪","N 2.7٪"],
+    ar:{ name:"كورا N", tagline:"نيتروجين بوليمري مركّز · بديل اليوريا الورقية",
+      desc:"تركيز عالٍ جدًا من النيتروجين (180 غم/لتر) في مصفوفة بوليمرية، بديل تقني واقتصادي فائق الكفاءة لليوريا الورقية.",
+      tags:["N 180غم/ل","سلسلة كورا","مضاد إجهاد"],
       full:[
-        "التركيبة: منغنيز 13.9٪، فوسفور 6.6٪، نيتروجين 2.7٪.",
-        "ينشّط نحو 30 إنزيمًا نباتيًا، ويحفّز تخليق البروتينات والكربوهيدرات.",
-        "يعيد توزيع الفوسفور من الأوراق القديمة إلى الأعضاء التناسلية، ويرفع محتوى السكريات والكلوروفيل.",
-        "يعالج اصفرار الأوراق، والبقع الرمادية في الحبوب، والاصفرار المرقط في بنجر السكر.",
-        "معدل الاستخدام: 0.5 – 2.0 لتر/هكتار رشًا ورقيًا، حسب المحصول ومرحلة النمو."
+        "التركيب: نيتروجين 180 غم/لتر في مصفوفة بوليمرية تحمي العنصر وتطلقه تدريجيًا.",
+        "يحفّز النمو الخضري ويرفع نسبة البروتين في الحبوب بشكل ملحوظ.",
+        "في التسميد الورقي يكون النيتروجين في المصفوفة البوليمرية أكثر فعالية من النيتروجين التقليدي بـ12–20 مرة.",
+        "معالجة ورقية للقمح بجرعة 2.0 لتر/هكتار تعادل 10–15 كغم/هكتار من اليوريا.",
+        "مضاد إجهاد فعّال بعد الإفراط في المبيدات وأثناء الجفاف (استهلاك ماء لا يقل عن 100–150 لتر/هكتار).",
+        "وقت الاستخدام: مرحلة النمو المكثف، والمراحل المتأخرة لمحاصيل الحبوب لتحسين جودة الحبة."
       ]},
-    en:{ name:"Manganese – Phosphorus", tagline:"Anti-stress foliar blend",
-      desc:"Fast-absorbed manganese and phosphorus that boost immunity and photosynthesis — especially effective on acidic soils.",
-      tags:["Mn 13.9%","P 6.6%","N 2.7%"],
+    en:{ name:"Kora N", tagline:"Concentrated polymer nitrogen · foliar urea alternative",
+      desc:"A very high nitrogen concentration (180 g/L) in a polymer matrix — a highly efficient technical and economic alternative to foliar urea.",
+      tags:["N 180g/L","Kora series","Anti-stress"],
       full:[
-        "Composition: Manganese 13.9%, Phosphorus 6.6%, Nitrogen 2.7%.",
-        "Activates around 30 plant enzymes and drives protein and carbohydrate synthesis.",
-        "Remobilizes phosphorus from old leaves to reproductive organs; raises sugar and chlorophyll content.",
-        "Treats leaf yellowing, grey grain spot, and speckled yellowing in sugar beet.",
-        "Rate: 0.5–2.0 L/ha as a foliar spray, depending on crop and growth stage."
+        "Composition: 180 g/L nitrogen in a polymer matrix that protects the element and releases it gradually.",
+        "Drives vegetative growth and markedly raises grain protein content.",
+        "In foliar feeding, nitrogen in the polymer matrix is 12–20× more effective than conventional nitrogen.",
+        "A foliar wheat treatment at 2.0 L/ha equals 10–15 kg/ha of urea.",
+        "Effective anti-stress agent after pesticide overuse and during drought (water use ≥ 100–150 L/ha).",
+        "Timing: intensive growth stage, and late stages of cereal crops to improve grain quality."
       ]}
   },
+
+  /* ===== 3 · كورا PK (سلسلة كورا) ===== */
   {
     img:"assets/photo-product/3.jpeg",
-    ar:{ name:"سماد الحديد", tagline:"حديد مخلبي، امتصاص حتى 95٪",
-      desc:"عنصر أساسي لتكوين الكلوروفيل والتنفس؛ يعالج الاصفرار بين العروق ويوقف تراجع النمو.",
-      tags:["Fe 6.5٪","امتصاص 95٪"],
+    ar:{ name:"كورا PK", tagline:"فوسفور وبوتاسيوم مركّز · للإزهار والعقد",
+      desc:"تركيبة قوية (فوسفور 200 غم/لتر، بوتاسيوم 220 غم/لتر) لمراحل الإزهار والعقد، تعزز تكوين الثمار ومقاومة الإجهاد البيئي.",
+      tags:["P 200غم/ل","K 220غم/ل","سلسلة كورا"],
       full:[
-        "حديد مخلبي بنسبة 6.5٪، مع أحماض أمينية بروتينية 5٪ وأحماض هيدروكسي كربوكسيلية 20٪.",
-        "فعّال في التربة الكلسية وظروف الرطوبة العالية.",
-        "يعالج الاصفرار بين العروق على الأوراق الصغيرة، وتوقف النمو، وموت الأوراق التدريجي.",
-        "يرفع كفاءة التمثيل الضوئي والتنفس، ويخفض مستويات النترات في المحصول.",
-        "معدل الاستخدام: 0.5 – 3 لتر/هكتار، كل 10–14 يومًا عند ظهور الأعراض."
+        "التركيب: فوسفور 200 غم/لتر، بوتاسيوم 220 غم/لتر.",
+        "أعلى منتجات سلسلة كورا تركيزًا للمواد الفعالة، بمعدل استهلاك منخفض، ما يجعله خيارًا اقتصاديًا فعّالًا.",
+        "ملاءمة عالية للاستخدام المشترك مع مبيدات الآفات بفضل القاعدة البوليمرية المرتفعة.",
+        "يُستخدم خلال النمو النشط، ولمحاصيل الحبوب الشتوية واللفت بعد الإنبات (خريفًا لتحمل الشتاء، وربيعًا لتكوين المحصول).",
+        "يزيد بروتين القمح بنسبة 1.4٪ ويرفع السكريات عمومًا، وأثبتت التجارب تحسّن مقاومة النبات للشتاء."
       ]},
-    en:{ name:"Iron Fertilizer", tagline:"Chelated iron, up to 95% uptake",
-      desc:"Essential for chlorophyll formation and respiration — corrects interveinal yellowing and halts stunted growth.",
-      tags:["Fe 6.5%","95% uptake"],
+    en:{ name:"Kora PK", tagline:"Concentrated phosphorus & potassium · flowering and set",
+      desc:"A strong formula (P 200 g/L, K 220 g/L) for flowering and fruit set, boosting fruit formation and environmental-stress resistance.",
+      tags:["P 200g/L","K 220g/L","Kora series"],
       full:[
-        "6.5% chelated iron, with 5% protein amino acids and 20% hydroxy-carboxylic acids.",
-        "Effective on calcareous soils and under high-moisture conditions.",
-        "Treats interveinal chlorosis on young leaves, stalled growth, and progressive leaf death.",
-        "Boosts photosynthesis and respiration efficiency; lowers nitrate levels in the crop.",
-        "Rate: 0.5–3 L/ha every 10–14 days once symptoms appear."
+        "Composition: Phosphorus 200 g/L, Potassium 220 g/L.",
+        "The most concentrated product in the Kora series, with a low application rate — an economical, effective choice.",
+        "Highly compatible with tank-mixing pesticides thanks to its high polymer base.",
+        "Used during active growth, and on winter cereals and rapeseed after emergence (autumn for winter hardiness, spring for yield formation).",
+        "Raises wheat protein by 1.4% and sugars generally; trials confirm improved winter resistance."
       ]}
   },
+
+  /* ===== 4 · كورا NPK-2 (سلسلة كورا — غني بالبوتاسيوم) ===== */
   {
     img:"assets/photo-product/4.jpg",
-    ar:{ name:"سماد الكالسيوم", tagline:"تقوية الأنسجة ومنع التشقق",
-      desc:"تركيز عالٍ من الكالسيوم والنيتروجين يقوّي مناعة النبات ويمنع تعفن نهاية الزهرة وتشقق الثمار.",
-      tags:["Ca 135غم/ل","N 80غم/ل"],
+    ar:{ name:"كورا NPK-2", tagline:"غني بالبوتاسيوم · لتضخيم الثمار والتخزين",
+      desc:"بوتاسيوم عالٍ (150 غم/لتر) مع نيتروجين وفوسفور، لمراحل تضخم الثمار: يزيد الحجم ونسبة السكر ويحسّن جودة التخزين.",
+      tags:["K 150غم/ل","N 75غم/ل","P 35غم/ل"],
       full:[
-        "التركيز: 135 غم/لتر كالسيوم، 80 غم/لتر نيتروجين، بامتصاص يصل إلى 95٪.",
-        "يمنع تشقق الثمار وتعفنها، ويحسّن نمو الجذور وتوازن الماء داخل النبات.",
-        "يعالج تشوّه الأوراق الجديدة، والبقع الصفراء، وتعفن نهاية الزهرة والنخر المر.",
-        "يقلل من حموضة التربة ويحسّن بيئة النمو العامة.",
-        "معدل الاستخدام: 1 – 3 لتر/هكتار كل 10–14 يومًا حسب المحصول."
+        "التركيب: نيتروجين 75 غم/لتر، فوسفور 35 غم/لتر، بوتاسيوم 150 غم/لتر.",
+        "يُطبّق في مراحل نمو وتضخم الثمار لزيادة حجم المحصول ورفع نسبة السكر في الفاكهة والبنجر.",
+        "يحسّن جودة التخزين في البطاطس، ويُستخدم على الخضروات والفواكه والتوت في الحقل والبيوت المحمية.",
+        "وقت الاستخدام: قبل الحصاد بفترة قصيرة.",
+        "مضاد إجهاد فعّال، خاصة بعد الإفراط في المبيدات أو في ظروف الجفاف الحراري."
       ]},
-    en:{ name:"Calcium Fertilizer", tagline:"Stronger tissue, no fruit cracking",
-      desc:"High calcium and nitrogen concentration that boosts plant immunity and prevents blossom-end rot and fruit cracking.",
-      tags:["Ca 135g/L","N 80g/L"],
+    en:{ name:"Kora NPK-2", tagline:"Potassium-rich · fruit bulking and storage",
+      desc:"High potassium (150 g/L) with nitrogen and phosphorus for fruit-bulking stages: increases size, raises sugar, and improves storage quality.",
+      tags:["K 150g/L","N 75g/L","P 35g/L"],
       full:[
-        "Concentration: 135 g/L calcium, 80 g/L nitrogen, with up to 95% uptake.",
-        "Prevents fruit cracking and rot; improves root growth and internal water balance.",
-        "Treats new-leaf deformation, yellow spotting, blossom-end rot and bitter pit.",
-        "Reduces soil acidity and improves the overall growing environment.",
-        "Rate: 1–3 L/ha every 10–14 days depending on crop."
+        "Composition: Nitrogen 75 g/L, Phosphorus 35 g/L, Potassium 150 g/L.",
+        "Applied during fruit growth and bulking to increase crop size and raise sugar content in fruit and beet.",
+        "Improves storage quality in potato; used on vegetables, fruit and berries in open field and greenhouses.",
+        "Timing: shortly before harvest.",
+        "An effective anti-stress agent, especially after pesticide overuse or under heat-drought conditions."
       ]}
   },
+
+  /* ===== 5 · أكوادون مايكرو توربو (سلسلة أكوادون-مايكرو) ===== */
   {
     img:"assets/photo-product/5.jpeg",
-    ar:{ name:"سماد الكبريت", tagline:"بروتين أعلى وجلوتين أفضل",
-      desc:"عنصر متوسط أساسي يحفّز الأحماض الأمينية والكلوروفيل، مثالي للمحاصيل الزيتية والبقولية والحبوب.",
-      tags:["SO₃ 70٪","N 10٪"],
+    ar:{ name:"أكوادون مايكرو توربو", tagline:"عناصر دقيقة عالية الكفاءة · الأكثر شعبية",
+      desc:"مجموعة متطورة من المغذيات الدقيقة (بورون، موليبدنوم، زنك، حديد، منغنيز، كوبالت) بتركيزات متوازنة، للتغذية الورقية عالية الكفاءة.",
+      tags:["B · Mo · Zn","Fe · Mn · Co","سلسلة مايكرو"],
       full:[
-        "التركيب: ثالث أكسيد الكبريت SO₃ 70٪، نيتروجين 10٪.",
-        "يرفع نسبة البروتين والجلوتين في الحبوب، ونسبة الزيت في البذور الزيتية.",
-        "يحسّن امتصاص النيتروجين ويقلل فقده، ويرفع مقاومة الجفاف والأمراض.",
-        "الأنسب لـ: الخضراوات الصليبية، البقوليات، المحاصيل الزيتية (اللفت، الكتان)، الحبوب.",
-        "معدل الاستخدام: 0.5 – 3.0 لتر/هكتار حسب المحصول ومرحلة النمو."
+        "مركّبات متخصصة من العناصر الدقيقة مع البورون والموليبدنوم، والزنك والحديد والمنغنيز والكوبالت بتركيزات عالية ومعيارية.",
+        "العلامة الأكثر شعبية في سلسلة أكوادون-مايكرو، تُستخدم لمختلف المحاصيل ضمن برامج التغذية.",
+        "الكوبالت يلعب دورًا حاسمًا في التثبيت الحيوي للنيتروجين في البقوليات والأرز.",
+        "صيغ متخصصة لبنجر السكر (1.0–2.5 ل/هـ)، البقوليات (1.0–2.0 ل/طن)، والأعشاب المعمرة (1.0–2.5 ل/هـ).",
+        "تُطبّق ورقيًا: التغذية الأولى في طور 4–6 أوراق، والثانية بعد 10–14 يومًا."
       ]},
-    en:{ name:"Sulfur Fertilizer", tagline:"Higher protein, better gluten",
-      desc:"A key secondary nutrient that drives amino-acid and chlorophyll synthesis — ideal for oilseed, legume and grain crops.",
-      tags:["SO₃ 70%","N 10%"],
+    en:{ name:"Aquadon Micro Turbo", tagline:"High-efficiency micronutrients · the most popular",
+      desc:"An advanced micronutrient blend (boron, molybdenum, zinc, iron, manganese, cobalt) at balanced concentrations for high-efficiency foliar feeding.",
+      tags:["B · Mo · Zn","Fe · Mn · Co","Micro series"],
       full:[
-        "Composition: SO₃ 70%, Nitrogen 10%.",
-        "Raises protein and gluten content in grain, and oil content in oilseed crops.",
-        "Improves nitrogen uptake and cuts losses; increases drought and disease resistance.",
-        "Best suited to: brassicas, legumes, oilseed crops (rapeseed, flax), and cereals.",
-        "Rate: 0.5–3.0 L/ha depending on crop and growth stage."
+        "Specialized micronutrient compounds with boron and molybdenum, plus zinc, iron, manganese and cobalt at high, standardized concentrations.",
+        "The most popular mark in the Aquadon-Micro series, used across crops within feeding programs.",
+        "Cobalt plays a decisive role in biological nitrogen fixation in legumes and rice.",
+        "Specialized formulas for sugar beet (1.0–2.5 L/ha), legumes (1.0–2.0 L/t), and perennial grasses (1.0–2.5 L/ha).",
+        "Applied foliar: first feed at the 4–6 true-leaf stage, the second 10–14 days later."
       ]}
   },
+
+  /* ===== 6 · أكوادون للخضروات (سلسلة أكوادون-مايكرو) ===== */
   {
     img:"assets/photo-product/6.jpeg",
-    ar:{ name:"مغنيسيوم وزنك مضاد للإجهاد", tagline:"صيغة متوازنة عالية الامتصاص",
-      desc:"لعلاج نقص المغنيسيوم والزنك سريعًا، ورفع مقاومة النبات للجفاف والحرارة والأمراض.",
-      tags:["MgO 6.8٪","Zn 6.8٪"],
+    ar:{ name:"أكوادون للخضروات", tagline:"كبريت ومغنيسيوم عاليان · للخضروات والبطاطس",
+      desc:"سماد بتركيز عالٍ من الكبريت والمغنيسيوم مع الحديد والمنغنيز وبورون أعلى، مصمّم لدعم الخضروات والبطاطس ورفع الإنتاجية.",
+      tags:["SO₄ 60غ/ل","Mg 23غ/ل","B 1.4غ/ل"],
       full:[
-        "التركيبة: MgO 6.8٪، Zn 6.8٪، أحماض هيدروكسي كربوكسيلية 7.5٪، مع نسب من N وP₂O₅ وSO₃.",
-        "علاج سريع لنقص المغنيسيوم والزنك، يحسّن التمثيل الضوئي وتخليق السكريات والبروتينات والفيتامينات.",
-        "يرفع مقاومة النبات للجفاف والحرارة والأمراض، ويزيد الإنتاجية وجودة المحصول.",
-        "معدل الاستخدام: 0.5 – 3.0 لتر/هكتار رشًا ورقيًا للمحاصيل الحقلية."
+        "يتميّز بارتفاع محتوى الكبريت (SO₄ حتى 60,000 ملغ/لتر) والمغنيسيوم (23,000 ملغ/لتر).",
+        "صيغة «للمحاصيل الخضرية» تحوي جرعة بورون أكبر (1400 ملغ/لتر) مع جرعات كبيرة من الحديد والمنغنيز.",
+        "«يونيفرسال» مصدر شامل للكبريت والمغنيسيوم والعناصر الدقيقة لأي محصول.",
+        "يُطبّق ورقيًا وجذريًا، ولمعالجة درنات البطاطس قبل الزراعة (1.0–2.0 ل/طن).",
+        "نتائج ممتازة على القمح الربيعي والخضروات ومحاصيل الفاكهة والتوت وفول الصويا، 1–3 مرات بفاصل 10–15 يومًا."
       ]},
-    en:{ name:"Anti-Stress Mg-Zn", tagline:"Balanced, high-uptake formula",
-      desc:"Rapidly corrects magnesium and zinc deficiency, and raises plant resistance to drought, heat and disease.",
-      tags:["MgO 6.8%","Zn 6.8%"],
+    en:{ name:"Aquadon for Vegetables", tagline:"High sulfur & magnesium · for vegetables and potato",
+      desc:"A fertilizer high in sulfur and magnesium with iron, manganese and elevated boron, designed to support vegetables and potato and raise yield.",
+      tags:["SO₄ 60g/L","Mg 23g/L","B 1.4g/L"],
       full:[
-        "Composition: MgO 6.8%, Zn 6.8%, 7.5% hydroxy-carboxylic acids, plus N, P₂O₅ and SO₃.",
-        "Fast correction of magnesium and zinc deficiency; improves photosynthesis and sugar, protein and vitamin synthesis.",
-        "Increases resistance to drought, heat and disease, and lifts yield and crop quality.",
-        "Rate: 0.5–3.0 L/ha as a foliar spray for field crops."
+        "Distinguished by high sulfur (SO₄ up to 60,000 mg/L) and magnesium (23,000 mg/L) content.",
+        "The 'vegetable crops' formula carries a larger boron dose (1400 mg/L) with substantial iron and manganese.",
+        "'Universal' is a complete source of sulfur, magnesium and micronutrients for any crop.",
+        "Applied foliar and to roots, and for pre-planting potato-tuber treatment (1.0–2.0 L/t).",
+        "Excellent results on spring wheat, vegetables, fruit and berry crops and soybean, 1–3 times at 10–15 day intervals."
       ]}
   },
+
+  /* ===== 7 · أكواليت زنك (سلسلة أكواليت — مصححات نقص) ===== */
   {
     img:"assets/photo-product/7.jpeg",
-    ar:{ name:"سماد البوتاسيوم المعدني", tagline:"يزيد المحصول 10–35٪",
-      desc:"تركيز عالٍ من البوتاسيوم مع عناصر مخلبية دقيقة، يقوّي المناعة ويطيل مدة تخزين المحصول.",
-      tags:["K 152غم/ل","+10-35٪"],
+    ar:{ name:"أكواليت زنك", tagline:"مصحّح نقص الزنك · جرعات صغيرة فائقة التركيز",
+      desc:"سماد سائل عالي الفعالية يحتوي الزنك مدعّمًا بالنيتروجين والبورون والكبريت، لمعالجة البذور والتسميد الورقي.",
+      tags:["Zn 28غ/ل","N 20غ/ل","B · S"],
       full:[
-        "التركيبة: بوتاسيوم 15.2٪، فوسفور 14.2٪، نيتروجين 6.6٪، كبريت 4.6٪، وعناصر صغرى مخلبية (Mn, Cu, Zn, Fe, Mo, B, Se, Co).",
-        "ينشّط التمثيل الغذائي والإنزيمات، ويعزز مقاومة الجفاف والصقيع والأمراض (البياض الدقيقي، الصدأ، العفن).",
-        "مثالي للمراحل المتأخرة، قبل الحصاد بـ2–3 أسابيع، ومتوافق مع المبيدات والمستحضرات الحيوية.",
-        "يزيد المحصول بنسبة 10–35٪، ويطيل مدة التخزين."
+        "التركيب: زنك 28 غم/لتر، نيتروجين 20 غم/لتر، بورون 1 غم/لتر، كبريت 4 غم/لتر.",
+        "يُستخدم في المعالجة المسبقة للبذور والرش الورقي للذرة والحبوب وبنجر السكر والعنب والفاكهة والتوت والبرسيم والخيار والطماطم.",
+        "ينظّم الزنك التثبيت الحيوي للنيتروجين في البقوليات، ما يبرّر استخدامه على فول الصويا والبازلاء.",
+        "يزيد مقاومة المحاصيل للصقيع والجفاف، ويحسّن احتفاظ النبات بالرطوبة.",
+        "يرفع المناعة: مقاومة الطماطم للبقع البنية، والحبوب لأعفان الجذور، والبطاطس للفحة المتأخرة."
       ]},
-    en:{ name:"Mineral Potassium", tagline:"Lifts yield by 10–35%",
-      desc:"A high concentration of potassium with trace chelates that strengthens immunity and extends crop storage life.",
-      tags:["K 152g/L","+10-35%"],
+    en:{ name:"Aqualit Zinc", tagline:"Zinc deficiency corrector · small, ultra-concentrated doses",
+      desc:"A highly effective liquid fertilizer with zinc reinforced by nitrogen, boron and sulfur, for seed treatment and foliar feeding.",
+      tags:["Zn 28g/L","N 20g/L","B · S"],
       full:[
-        "Composition: Potassium 15.2%, Phosphorus 14.2%, Nitrogen 6.6%, Sulfur 4.6%, plus chelated micronutrients (Mn, Cu, Zn, Fe, Mo, B, Se, Co).",
-        "Activates metabolism and enzymes; boosts resistance to drought, frost and disease (powdery mildew, rust, rot).",
-        "Ideal for late growth stages, 2–3 weeks before harvest, and compatible with pesticides and biologicals.",
-        "Increases yield by 10–35% and extends storage life."
+        "Composition: Zinc 28 g/L, Nitrogen 20 g/L, Boron 1 g/L, Sulfur 4 g/L.",
+        "Used for pre-treating seed and foliar feeding of corn, cereals, sugar beet, grapes, fruit and berries, alfalfa, cucumber and tomato.",
+        "Zinc regulates biological nitrogen fixation in legumes, justifying its use on soybean and peas.",
+        "Increases crop resistance to frost and drought, and improves the plant's moisture retention.",
+        "Raises immunity: tomato resistance to brown spot, cereals to root rots, and potato to late blight."
       ]}
   },
+
+  /* ===== 8 · أكواليت بور (سلسلة أكواليت) ===== */
   {
     img:"assets/photo-product/8.jpeg",
-    ar:{ name:"سماد نيتروجيني فائق التركيز", tagline:"نمو خضري سريع وكثيف",
-      desc:"لنمو خضري سريع وأوراق كثيفة نابضة بالحياة، ويدعم تعافي النبات من الإجهاد والجفاف والصقيع.",
-      tags:["N 41.1٪"],
+    ar:{ name:"أكواليت بور", tagline:"مصحّح نقص البورون · للتزهير وعقد البذور",
+      desc:"سماد سائل بالبورون والنيتروجين والكبريت، يدعم التزهير وعقد البذور ورفع الجودة، ويرفع مقاومة الجفاف والصقيع والملوحة.",
+      tags:["B 95غ/ل","N 50غ/ل","S 3غ/ل"],
       full:[
-        "التركيبة: نيتروجين 41.1٪، فوسفور 2.47٪، بوتاسيوم 4.11٪، وعناصر صغرى متكاملة (Zn, MgO, Cu, Fe, Mn, Mo, B, Co).",
-        "يعزز النمو الخضري النشط، ويرفع الغلة ويحسّن جودة المحاصيل.",
-        "مناسب للخضروات والفاكهة والتوت والعنب والزهور والمروج والنباتات المنزلية.",
-        "الاستخدام: 15–30 مل لكل 10 لتر ماء، رشًا أو ريًا كل 7 إلى 15 يومًا."
+        "التركيب: بورون 95 غم/لتر، نيتروجين 50 غم/لتر، كبريت 3 غم/لتر.",
+        "أعلى فعالية على دوار الشمس وبنجر السكر والكولزا والكرنب والحنطة السوداء والبقوليات.",
+        "مرحلة النمو الخضري: يحفّز التطور وسطح الأوراق وتكوين المحصول.",
+        "مرحلة التبرعم (الفترة الحرجة للبورون): الرش الرئيسي لزيادة عقد البذور.",
+        "مرحلة تكوين المحصول: يرفع سكريات الجذور وبروتين فول الصويا وزيتية الكولزا، ويحسّن التخزين ومقاومة الملوحة."
       ]},
-    en:{ name:"Super-Concentrated Nitrogen", tagline:"Fast, dense green growth",
-      desc:"Drives rapid vegetative growth and dense, vibrant foliage, and helps plants recover from stress, drought and frost.",
-      tags:["N 41.1%"],
+    en:{ name:"Aqualit Boron", tagline:"Boron deficiency corrector · flowering and seed set",
+      desc:"A liquid fertilizer with boron, nitrogen and sulfur that supports flowering, seed set and quality, and raises resistance to drought, frost and salinity.",
+      tags:["B 95g/L","N 50g/L","S 3g/L"],
       full:[
-        "Composition: Nitrogen 41.1%, Phosphorus 2.47%, Potassium 4.11%, plus a full micronutrient set (Zn, MgO, Cu, Fe, Mn, Mo, B, Co).",
-        "Drives active vegetative growth; raises yield and improves crop quality.",
-        "Suited to vegetables, fruit, berries, grapes, flowers, lawns and houseplants.",
-        "Use: 15–30 mL per 10 L water, sprayed or watered in every 7–15 days."
+        "Composition: Boron 95 g/L, Nitrogen 50 g/L, Sulfur 3 g/L.",
+        "Highest efficacy on sunflower, sugar beet, rapeseed, cabbage, buckwheat and legumes.",
+        "Vegetative stage: stimulates development, leaf surface and crop formation.",
+        "Budding stage (the critical boron window): the main spray to increase seed set.",
+        "Yield-formation stage: raises root sugars, soybean protein and rapeseed oil content, and improves storage and salinity resistance."
       ]}
   },
+
+  /* ===== 9 · أكواليت بور-موليبدنوم (سلسلة أكواليت) ===== */
   {
     img:"assets/photo-product/9.jpg",
-    ar:{ name:"السماد الشامل", tagline:"من البذرة حتى الحصاد",
-      desc:"مزيج متكامل من الأحماض الأمينية والعناصر الكبرى والصغرى، مناسب لجميع المحاصيل في كل مراحل النمو.",
-      tags:["أحماض أمينية 15٪"],
+    ar:{ name:"أكواليت بور-موليبدنوم", tagline:"بورون وموليبدنوم · لتثبيت النيتروجين",
+      desc:"سماد بالبورون والموليبدنوم والنيتروجين، يعزّز تثبيت وامتصاص النيتروجين ويحسّن الجودة ومقاومة الإجهاد، خاصة للبقوليات.",
+      tags:["B 30غ/ل","Mo 9غ/ل","N 30غ/ل"],
       full:[
-        "يحتوي أحماضًا أمينية بنسبة 15٪، إلى جانب الكبريت والنيتروجين والمغنيسيوم والبوتاسيوم وعناصر صغرى متعددة.",
-        "يحفّز النمو الخضري والزهري، ويخفف إجهاد الزراعة والنقل، ويسرّع النضج.",
-        "يُستخدم لنقع البذور والدرنات، الرش الورقي، التغذية الجذرية، وتسميد الأشجار المثمرة وشجيرات التوت.",
-        "حل اقتصادي شامل يغطي جميع أنواع المحاصيل من الربيع وحتى الحصاد."
+        "التركيب: بورون 30 غم/لتر، موليبدنوم 9 غم/لتر، نيتروجين 30 غم/لتر، كبريت 3 غم/لتر.",
+        "مصدر فعّال للموليبدنوم، مع دور تآزري للبورون والنيتروجين لتعزيز كفاءة الامتصاص.",
+        "البقوليات الأكثر احتياجًا للموليبدنوم لدوره الأساسي في تثبيت النيتروجين.",
+        "يُستخدم على البقوليات والكرنب وبنجر السكر والكولزا والذرة ودوار الشمس والكتان والحبوب والطماطم والفاكهة.",
+        "يزيد بروتين فول الصويا وزيت الكولزا وسكريات الجذور، ويعزّز مقاومة البرودة والجفاف وتثبيت الأغشية الخلوية."
       ]},
-    en:{ name:"Universal Complex Fertilizer", tagline:"From seed to harvest",
-      desc:"A complete blend of amino acids and macro/micro nutrients, suited to every crop at every growth stage.",
-      tags:["15% amino acids"],
+    en:{ name:"Aqualit Boron-Molybdenum", tagline:"Boron & molybdenum · for nitrogen fixation",
+      desc:"A fertilizer with boron, molybdenum and nitrogen that boosts nitrogen fixation and uptake and improves quality and stress resistance, especially for legumes.",
+      tags:["B 30g/L","Mo 9g/L","N 30g/L"],
       full:[
-        "Contains 15% amino acids, alongside sulfur, nitrogen, magnesium, potassium and multiple micronutrients.",
-        "Stimulates vegetative and floral growth; eases transplant stress and speeds ripening.",
-        "Used for seed/tuber soaking, foliar spraying, root feeding, and fertilizing fruit trees and berry bushes.",
-        "A single economical solution covering every crop, spring through harvest."
-      ]}
-  },
-  {
-    img:"assets/photo-product/10.jpg",
-    ar:{ name:"أكوادون مايكرو وكورا", tagline:"تقنية المصفوفة البوليمرية",
-      desc:"أسمدة بوليمرية فائقة التركيز تحبس العناصر الغذائية وتطلقها تدريجيًا على مدى أسابيع.",
-      tags:["تقنية بوليمرية","تحلل حيوي كامل"],
-      full:[
-        "تحبس المصفوفة البوليمرية العناصر الكبرى والصغرى وتحميها من التحلل المائي والأكسدة والأشعة فوق البنفسجية.",
-        "تثبّت العناصر على سطح الورقة فلا تُغسل بالمطر، وتمنح امتصاصًا تدريجيًا مدته 14–20 يومًا.",
-        "«أكوادون مايكرو»: عناصر صغرى ووسطى مخصصة لكل محصول. «كورا»: عناصر كبرى NPK بتركيبات NPK-1، NPK-2، فوسفور، وآزوت.",
-        "تتحلل المصفوفة خلال 2–3 أسابيع إلى ثاني أكسيد الكربون والماء دون أي بقايا ضارة.",
-        "نتائج ميدانية موثقة (2010–2026): زيادات إنتاج من 6٪ حتى 120٪ حسب المحصول — حبوب، بقوليات، بنجر سكر، بطاطس."
-      ]},
-    en:{ name:"Aquadon Micro & Cora", tagline:"Polymer-matrix technology",
-      desc:"Ultra-concentrated polymer fertilizers that lock in nutrients and release them gradually over several weeks.",
-      tags:["Polymer matrix","Fully biodegradable"],
-      full:[
-        "The polymer matrix encapsulates macro and micro nutrients, protecting them from hydrolysis, oxidation and UV.",
-        "Nutrients bind to the leaf surface so rain won't wash them off, giving 14–20 days of gradual uptake.",
-        "\"Aquadon Micro\": crop-specific micro/meso nutrients. \"Cora\": macro NPK line with NPK-1, NPK-2, Phosphorus and Nitrogen variants.",
-        "The matrix fully biodegrades within 2–3 weeks into CO₂ and water, leaving no harmful residue.",
-        "Documented field results (2010–2026): yield gains of 6–120% across grain, legume, sugar beet and potato crops."
-      ]}
-  },
-  {
-    img:"assets/photo-product/11.jpeg",
-    ar:{ name:"NPK 18-18-18 السائل المركز", tagline:"تركيبة متوازنة بالكامل",
-      desc:"نسب متساوية من النيتروجين والفوسفور والبوتاسيوم مع عناصر دقيقة مخلبية، امتصاص يصل إلى 95٪.",
-      tags:["N 18","P 18","K 18"],
-      full:[
-        "نسب متساوية 18٪ لكل من N وP وK، إضافة إلى عناصر مخلبية (Fe, Zn, Cu, Mn, Mo, B, Se) والمغنيسيوم والكبريت.",
-        "فعّال في الظروف القاسية (حرارة مرتفعة، جفاف)، ويعزز التمثيل الضوئي ونمو الجذور والكتلة الخضرية.",
-        "يزيد الإنتاجية وجودة المحاصيل عبر تسميد ورقي متكامل.",
-        "معدل الاستخدام: 1–5 لتر/هكتار، بمحلول عامل 100–300 لتر/هكتار."
-      ]},
-    en:{ name:"NPK 18-18-18 Liquid", tagline:"A fully balanced formula",
-      desc:"Equal ratios of nitrogen, phosphorus and potassium with chelated micronutrients, absorbed at up to 95%.",
-      tags:["N 18","P 18","K 18"],
-      full:[
-        "Equal 18% ratios of N, P and K, plus chelated micronutrients (Fe, Zn, Cu, Mn, Mo, B, Se), magnesium and sulfur.",
-        "Effective under harsh conditions (high heat, drought); boosts photosynthesis, root growth and green mass.",
-        "Increases yield and crop quality through complete foliar feeding.",
-        "Rate: 1–5 L/ha, in a working solution of 100–300 L/ha."
-      ]}
-  },
-  {
-    img:"assets/photo-product/12.jpeg",
-    ar:{ name:"سماد الفوسفور – إيزاغري", tagline:"تحفيز الجذور وتسريع النضج",
-      desc:"فوسفور سائل عالي التركيز مع أحماض أمينية وعناصر مخلبية، يحفّز الجذور ويسرّع النضج والحصاد.",
-      tags:["P₂O₅ 27.7٪"],
-      full:[
-        "التركيبة: P₂O₅ 27.7٪، N 9.7٪، K₂O 6.8٪، أحماض أمينية 2.0٪، عناصر صغرى مخلبية، مرطبات 1.0٪.",
-        "يعالج نقص الفوسفور، ويحفّز نمو الجذور القوية والعمليات الأيضية والبناء الضوئي.",
-        "يعزز مقاومة البرد والجفاف والأمراض، ويحسّن تكوين البذور والدرنات.",
-        "يزيد الإنتاجية بمقدار 5–10 سنتارات/هكتار.",
-        "الأنسب لـ: البطاطس، الحبوب، اللفت، بنجر السكر، عباد الشمس، الذرة."
-      ]},
-    en:{ name:"Phosphorus – Izagri", tagline:"Root power, faster ripening",
-      desc:"A high-concentration liquid phosphorus with amino acids and chelates that drives root growth and speeds ripening.",
-      tags:["P₂O₅ 27.7%"],
-      full:[
-        "Composition: P₂O₅ 27.7%, N 9.7%, K₂O 6.8%, 2.0% amino acids, chelated micronutrients, 1.0% wetting agents.",
-        "Corrects phosphorus deficiency; drives strong root growth, metabolism and photosynthesis.",
-        "Improves cold, drought and disease resistance, and seed/tuber formation.",
-        "Increases yield by 5–10 centners/ha.",
-        "Best suited to: potato, cereals, rapeseed, sugar beet, sunflower, and corn."
+        "Composition: Boron 30 g/L, Molybdenum 9 g/L, Nitrogen 30 g/L, Sulfur 3 g/L.",
+        "An effective molybdenum source, with a synergistic role for boron and nitrogen to boost uptake efficiency.",
+        "Legumes need molybdenum most, for its essential role in nitrogen fixation.",
+        "Used on legumes, cabbage, sugar beet, rapeseed, corn, sunflower, flax, cereals, tomato and fruit crops.",
+        "Raises soybean protein, rapeseed oil and root sugars, and boosts cold/drought resistance and cell-membrane stability."
       ]}
   }
 ];
@@ -332,18 +296,18 @@ const CROPS = [
       { ar:{ when:"قبل الزراعة", title:"معالجة البذور", text:"نقع البذور يرفع نسبة الإنبات ويبني جذورًا أعمق تقاوم الجفاف من الأسبوع الأول." },
         en:{ when:"Pre-sowing", title:"Seed treatment", text:"Soaking raises germination and builds deeper roots that resist drought from week one." },
         picks:[ {p:0, rate:{ ar:"1–2 ل/طن", en:"1–2 L/t" }} ] },
-      { ar:{ when:"مرحلة التفريع", title:"بناء الأشطاء", text:"المنغنيز والفوسفور يزيدان عدد الأشطاء المثمرة، وهو ما يحدد عدد السنابل لاحقًا." },
-        en:{ when:"Tillering", title:"Building tillers", text:"Manganese and phosphorus raise the number of productive tillers, which sets your final ear count." },
+      { ar:{ when:"مرحلة التفريع", title:"بناء الأشطاء", text:"النيتروجين المركّز يزيد عدد الأشطاء المثمرة، وهو ما يحدد عدد السنابل لاحقًا." },
+        en:{ when:"Tillering", title:"Building tillers", text:"Concentrated nitrogen raises the number of productive tillers, which sets your final ear count." },
         picks:[ {p:1, rate:{ ar:"0.5–2 ل/هـ", en:"0.5–2 L/ha" }} ] },
-      { ar:{ when:"الاستطالة", title:"تقوية الساق", text:"الكبريت يرفع البروتين، والسيليكون يصلّب الساق فيقلل الرقاد قبل الحصاد." },
-        en:{ when:"Stem elongation", title:"Strengthening the stem", text:"Sulfur lifts protein while silicon stiffens the stem, cutting lodging before harvest." },
-        picks:[ {p:4, rate:{ ar:"0.5–3 ل/هـ", en:"0.5–3 L/ha" }}, {p:0, rate:{ ar:"رش ورقي", en:"foliar spray" }} ] },
+      { ar:{ when:"الاستطالة", title:"تقوية الساق", text:"السيليكون يصلّب الساق فيقلل الرقاد، وكورا PK يعزّز تكوين السنابل قبل الحصاد." },
+        en:{ when:"Stem elongation", title:"Strengthening the stem", text:"Silicon stiffens the stem to cut lodging, while Kora PK boosts ear formation before harvest." },
+        picks:[ {p:0, rate:{ ar:"0.5–3 ل/هـ", en:"0.5–3 L/ha" }}, {p:2, rate:{ ar:"رش ورقي", en:"foliar spray" }} ] },
       { ar:{ when:"طرد السنابل", title:"حماية الإزهار", text:"البوتاسيوم يرفع مقاومة الأمراض في أخطر مرحلة، ويحسّن امتلاء الحبة." },
         en:{ when:"Heading", title:"Protecting flowering", text:"Potassium raises disease resistance at the most vulnerable stage and improves grain fill." },
-        picks:[ {p:6, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
-      { ar:{ when:"امتلاء الحبة", title:"رفع الجلوتين", text:"تغذية متوازنة أخيرة ترفع وزن الألف حبة ونسبة الجلوتين والبروتين." },
-        en:{ when:"Grain fill", title:"Raising gluten", text:"A final balanced feed lifts thousand-grain weight, gluten and protein." },
-        picks:[ {p:10, rate:{ ar:"1–5 ل/هـ", en:"1–5 L/ha" }} ] }
+        picks:[ {p:3, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
+      { ar:{ when:"امتلاء الحبة", title:"رفع الجلوتين", text:"النيتروجين البوليمري في المرحلة المتأخرة يرفع نسبة الجلوتين والبروتين ووزن الألف حبة." },
+        en:{ when:"Grain fill", title:"Raising gluten", text:"Late-stage polymer nitrogen lifts gluten, protein and thousand-grain weight." },
+        picks:[ {p:1, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] }
     ]
   },
   {
@@ -354,15 +318,15 @@ const CROPS = [
       { ar:{ when:"قبل الزراعة", title:"معالجة البذور", text:"السيليكون الحر يرفع الإنبات ويبني بادرات قوية تتحمل الغمر." },
         en:{ when:"Pre-sowing", title:"Seed treatment", text:"Free silicon raises germination and builds strong seedlings that tolerate flooding." },
         picks:[ {p:0, rate:{ ar:"1–2 ل/طن", en:"1–2 L/t" }} ] },
-      { ar:{ when:"التفريع", title:"زيادة الأشطاء", text:"تغذية متوازنة في الماء الدافئ تضاعف عدد الأشطاء المنتجة." },
-        en:{ when:"Tillering", title:"More tillers", text:"Balanced feeding in warm water multiplies the number of productive tillers." },
-        picks:[ {p:10, rate:{ ar:"1–5 ل/هـ", en:"1–5 L/ha" }} ] },
+      { ar:{ when:"التفريع", title:"زيادة الأشطاء", text:"العناصر الدقيقة (مايكرو توربو) تضاعف عدد الأشطاء المنتجة في الماء الدافئ." },
+        en:{ when:"Tillering", title:"More tillers", text:"Micronutrients (Micro Turbo) multiply the number of productive tillers in warm water." },
+        picks:[ {p:4, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
       { ar:{ when:"الطرد", title:"تصليب الساق", text:"أهم مرحلة في الأرز: السيليكون يمنع الرقاد الذي يفقدكم جزءًا من المحصول عند الحصاد." },
         en:{ when:"Panicle initiation", title:"Stem stiffening", text:"The critical rice stage: silicon prevents the lodging that costs you yield at harvest." },
-        picks:[ {p:0, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }}, {p:6, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
+        picks:[ {p:0, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }}, {p:3, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
       { ar:{ when:"امتلاء الحبة", title:"جودة الحبة", text:"البوتاسيوم يرفع نسبة الحبوب الكاملة ويقلل الكسر عند التبييض." },
         en:{ when:"Grain fill", title:"Grain quality", text:"Potassium raises the whole-grain share and reduces breakage during milling." },
-        picks:[ {p:6, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] }
+        picks:[ {p:3, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] }
     ]
   },
   {
@@ -375,32 +339,32 @@ const CROPS = [
         picks:[ {p:0, rate:{ ar:"2 ل/طن", en:"2 L/t" }} ] },
       { ar:{ when:"النمو الخضري", title:"بناء المجموع الخضري", text:"النيتروجين المركّز يبني المصنع الذي سيغذّي الدرنات لاحقًا." },
         en:{ when:"Vegetative growth", title:"Building canopy", text:"Concentrated nitrogen builds the factory that will feed the tubers later." },
-        picks:[ {p:7, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
+        picks:[ {p:1, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
       { ar:{ when:"بداية التدرن", title:"تحفيز عقد الدرنات", text:"الفوسفور في هذه النافذة الضيقة يحدد عدد الدرنات لكل نبات." },
         en:{ when:"Tuber initiation", title:"Setting tuber count", text:"Phosphorus in this narrow window sets how many tubers each plant forms." },
-        picks:[ {p:11, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
+        picks:[ {p:2, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
       { ar:{ when:"تضخيم الدرنات", title:"زيادة الحجم والنشا", text:"البوتاسيوم يضخّم الدرنة ويرفع النشا ويطيل التخزين بعد الحصاد." },
         en:{ when:"Tuber bulking", title:"Size and starch", text:"Potassium bulks the tuber, raises starch and extends post-harvest storage." },
-        picks:[ {p:6, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] }
+        picks:[ {p:3, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] }
     ]
   },
   {
     gain:"+53%",
-    ar:{ name:"الطماطم والخضروات", note:"برنامج المحاصيل الثمرية، يركّز على الكالسيوم لمنع تعفن نهاية الزهرة." },
-    en:{ name:"Tomato & Vegetables", note:"A fruiting-crop program centred on calcium to prevent blossom-end rot." },
+    ar:{ name:"الطماطم والخضروات", note:"برنامج المحاصيل الثمرية، يركّز على البورون والزنك لضمان عقد الثمار." },
+    en:{ name:"Tomato & Vegetables", note:"A fruiting-crop program centred on boron and zinc to secure fruit set and quality." },
     stages:[
-      { ar:{ when:"بعد الشتل", title:"تجاوز صدمة الشتل", text:"الأحماض الأمينية تقصّر فترة التوقف بعد النقل وتسرّع التجذير." },
-        en:{ when:"After transplant", title:"Beating transplant shock", text:"Amino acids shorten the post-transplant stall and speed rooting." },
-        picks:[ {p:8, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] },
-      { ar:{ when:"ما قبل الإزهار", title:"تجهيز العقد", text:"المغنيسيوم والزنك يرفعان عدد الأزهار المتكوّنة ويقلّلان تساقطها." },
-        en:{ when:"Pre-flowering", title:"Preparing fruit set", text:"Magnesium and zinc raise flower count and reduce blossom drop." },
-        picks:[ {p:5, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
-      { ar:{ when:"العقد والإثمار", title:"منع تعفن نهاية الزهرة", text:"الكالسيوم هنا ليس اختياريًا: هو الفرق بين ثمرة سليمة وأخرى تُرمى." },
-        en:{ when:"Fruit set", title:"Preventing blossom-end rot", text:"Calcium here isn't optional: it's the difference between a sound fruit and a discarded one." },
-        picks:[ {p:3, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
+      { ar:{ when:"بعد الشتل", title:"تجاوز صدمة الشتل", text:"الكبريت والمغنيسيوم يقصّران صدمة النقل ويسرّعان بناء الأوراق والتجذير." },
+        en:{ when:"After transplant", title:"Beating transplant shock", text:"Sulfur and magnesium shorten transplant shock and speed leaf-building and rooting." },
+        picks:[ {p:5, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] },
+      { ar:{ when:"ما قبل الإزهار", title:"تجهيز العقد", text:"الزنك يرفع عدد الأزهار المتكوّنة ويقلّل تساقطها ويدعم العقد." },
+        en:{ when:"Pre-flowering", title:"Preparing fruit set", text:"Zinc raises flower count, reduces blossom drop and supports fruit set." },
+        picks:[ {p:6, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
+      { ar:{ when:"العقد والإثمار", title:"ضمان عقد الثمار", text:"البورون هنا أساسي لعقد الثمار: هو الفرق بين عقد ناجح وأزهار تتساقط." },
+        en:{ when:"Fruit set", title:"Securing fruit set", text:"Boron here is essential for fruit set: the difference between successful set and dropping blossoms." },
+        picks:[ {p:7, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
       { ar:{ when:"النضج", title:"اللون والطعم والتخزين", text:"البوتاسيوم يرفع السكريات واللون، ويطيل عمر الثمرة على الرف." },
         en:{ when:"Ripening", title:"Colour, taste, shelf life", text:"Potassium lifts sugars and colour, and extends shelf life." },
-        picks:[ {p:6, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] }
+        picks:[ {p:3, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] }
     ]
   },
   {
@@ -411,15 +375,15 @@ const CROPS = [
       { ar:{ when:"قبل الزراعة", title:"معالجة البذور", text:"السيليكون ينشّط بكتيريا تثبيت النيتروجين فتتكوّن عقد جذرية أكثر وأكبر." },
         en:{ when:"Pre-sowing", title:"Seed treatment", text:"Silicon activates nitrogen-fixing bacteria, producing more and larger root nodules." },
         picks:[ {p:0, rate:{ ar:"1–2 ل/طن", en:"1–2 L/t" }} ] },
-      { ar:{ when:"3 أوراق حقيقية", title:"دعم مبكر", text:"المغنيسيوم والزنك يمنعان الاصفرار المبكر ويدعمان بناء العقد." },
-        en:{ when:"3 true leaves", title:"Early support", text:"Magnesium and zinc prevent early yellowing and support nodule formation." },
-        picks:[ {p:5, rate:{ ar:"0.5–2 ل/هـ", en:"0.5–2 L/ha" }} ] },
+      { ar:{ when:"3 أوراق حقيقية", title:"دعم مبكر", text:"الزنك يمنع الاصفرار المبكر وينظّم تثبيت النيتروجين ويدعم بناء العقد الجذرية." },
+        en:{ when:"3 true leaves", title:"Early support", text:"Zinc prevents early yellowing, regulates nitrogen fixation and supports nodule formation." },
+        picks:[ {p:6, rate:{ ar:"0.5–2 ل/هـ", en:"0.5–2 L/ha" }} ] },
       { ar:{ when:"بداية الإزهار", title:"تثبيت الأزهار", text:"الكبريت ضروري لتخليق البروتين في البقوليات تحديدًا." },
         en:{ when:"Early flowering", title:"Holding flowers", text:"Sulfur is essential for protein synthesis in legumes specifically." },
-        picks:[ {p:4, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
-      { ar:{ when:"ملء القرون", title:"وزن الحبة", text:"الفوسفور يرفع عدد الحبوب في القرن ووزنها النهائي." },
-        en:{ when:"Pod fill", title:"Seed weight", text:"Phosphorus raises seeds per pod and final seed weight." },
-        picks:[ {p:11, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] }
+        picks:[ {p:5, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
+      { ar:{ when:"ملء القرون", title:"وزن الحبة", text:"البورون والموليبدنوم يرفعان عقد الحبوب في القرن ووزنها ويعزّزان تثبيت النيتروجين." },
+        en:{ when:"Pod fill", title:"Seed weight", text:"Boron and molybdenum raise seed set per pod and weight, and boost nitrogen fixation." },
+        picks:[ {p:8, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] }
     ]
   },
   {
@@ -430,15 +394,15 @@ const CROPS = [
       { ar:{ when:"قبل الزراعة", title:"معالجة البذور", text:"بداية قوية تعني نظامًا جذريًا يصل لعمق أكبر في التربة." },
         en:{ when:"Pre-sowing", title:"Seed treatment", text:"A strong start means a root system that reaches deeper into the soil." },
         picks:[ {p:0, rate:{ ar:"1–2 ل/طن", en:"1–2 L/t" }} ] },
-      { ar:{ when:"4–6 أوراق", title:"علاج الاصفرار المرقط", text:"المنغنيز يعالج الاصفرار المرقط الشائع في بنجر السكر تحديدًا." },
-        en:{ when:"4–6 leaves", title:"Treating speckled yellows", text:"Manganese treats the speckled yellowing common specifically in sugar beet." },
-        picks:[ {p:1, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
-      { ar:{ when:"إغلاق الصفوف", title:"بناء الكتلة الخضرية", text:"الكبريت والنيتروجين يبنيان الأوراق التي ستصنع السكر." },
-        en:{ when:"Row closure", title:"Building canopy", text:"Sulfur and nitrogen build the leaves that will manufacture the sugar." },
-        picks:[ {p:4, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] },
+      { ar:{ when:"4–6 أوراق", title:"علاج الاصفرار المرقط", text:"العناصر الدقيقة (منغنيز وبورون) تعالج الاصفرار المرقط الشائع في بنجر السكر." },
+        en:{ when:"4–6 leaves", title:"Treating speckled yellows", text:"Micronutrients (manganese and boron) treat the speckled yellowing common in sugar beet." },
+        picks:[ {p:4, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
+      { ar:{ when:"إغلاق الصفوف", title:"بناء الكتلة الخضرية", text:"الكبريت والمغنيسيوم يبنيان الأوراق التي ستصنع السكر." },
+        en:{ when:"Row closure", title:"Building canopy", text:"Sulfur and magnesium build the leaves that will manufacture the sugar." },
+        picks:[ {p:5, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] },
       { ar:{ when:"تراكم السكر", title:"رفع نسبة السكر", text:"البوتاسيوم في آخر 3 أسابيع هو ما يحدد نسبة السكر عند التوريد." },
         en:{ when:"Sugar accumulation", title:"Raising sugar content", text:"Potassium in the final 3 weeks is what sets your sugar percentage at delivery." },
-        picks:[ {p:6, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] }
+        picks:[ {p:3, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] }
     ]
   },
   {
@@ -451,13 +415,13 @@ const CROPS = [
         picks:[ {p:0, rate:{ ar:"1–2 ل/طن", en:"1–2 L/t" }} ] },
       { ar:{ when:"4–6 أوراق", title:"الكبريت مبكرًا", text:"المحاصيل الزيتية شرهة للكبريت؛ نقصه يخفض نسبة الزيت مباشرة." },
         en:{ when:"4–6 leaves", title:"Sulfur, early", text:"Oilseeds are heavy sulfur feeders; a deficiency directly cuts oil content." },
-        picks:[ {p:4, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
-      { ar:{ when:"قبل الإزهار", title:"حماية القرص", text:"البورون والزنك يمنعان تشوّه القرص وفراغ مركزه." },
-        en:{ when:"Pre-flowering", title:"Protecting the head", text:"Boron and zinc prevent head deformation and hollow centres." },
-        picks:[ {p:5, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
-      { ar:{ when:"امتلاء البذور", title:"رفع نسبة الزيت", text:"تغذية متوازنة أخيرة ترفع وزن البذرة ونسبة الزيت فيها." },
-        en:{ when:"Seed fill", title:"Lifting oil content", text:"A final balanced feed raises seed weight and oil percentage." },
-        picks:[ {p:10, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] }
+        picks:[ {p:5, rate:{ ar:"1–3 ل/هـ", en:"1–3 L/ha" }} ] },
+      { ar:{ when:"قبل الإزهار", title:"حماية القرص", text:"البورون يمنع تشوّه القرص وفراغ مركزه ويزيد عقد البذور." },
+        en:{ when:"Pre-flowering", title:"Protecting the head", text:"Boron prevents head deformation and hollow centres and increases seed set." },
+        picks:[ {p:7, rate:{ ar:"1–2 ل/هـ", en:"1–2 L/ha" }} ] },
+      { ar:{ when:"امتلاء البذور", title:"رفع نسبة الزيت", text:"البوتاسيوم في NPK-2 يرفع وزن البذرة ونسبة الزيت فيها." },
+        en:{ when:"Seed fill", title:"Lifting oil content", text:"Potassium in NPK-2 raises seed weight and oil percentage." },
+        picks:[ {p:3, rate:{ ar:"2–3 ل/هـ", en:"2–3 L/ha" }} ] }
     ]
   }
 ];
@@ -642,17 +606,6 @@ function renderProducts(){
       </div>`;
     grid.appendChild(card);
   });
-
-  const add = document.createElement("article");
-  add.className = "product-card add-card";
-  add.setAttribute("data-reveal","");
-  add.innerHTML = `
-    <div class="plus">+</div>
-    <h3>${lang === "ar" ? "منتج جديد قريبًا" : "New product soon"}</h3>
-    <p>${lang === "ar"
-      ? "الكتالوج قابل للتوسّع — راسلونا لإضافة منتجكم القادم."
-      : "The catalog keeps growing — contact us to add your next product."}</p>`;
-  grid.appendChild(add);
 
   grid.querySelectorAll(".more-btn").forEach(b=>
     b.addEventListener("click", ()=> openProductModal(+b.dataset.idx)));
@@ -898,7 +851,7 @@ function moveTabSlider(){
   const a = active.getBoundingClientRect();
   const w = wrap.getBoundingClientRect();
   slider.style.width  = a.width + "px";
-  slider.style.transform = `translateX(${a.left - w.left - 4}px)`;
+  slider.style.transform = `translateX(${a.left - w.left}px)`;
 }
 
 function setTab(tab){
